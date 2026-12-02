@@ -1,0 +1,10 @@
+/build/
+/build-*/
+/out/
+/hash_lab
+*.o
+*.obj
+*.exe
+__pycache__/
+*.py[cod]
+/results/koch_custom.svg
